@@ -2,6 +2,8 @@
 
 A skin for the [BudsLink](https://github.com/maniacx/BudsLink) Flatpak that makes it look like the Nothing X app. Light and dark follow the system.
 
+The interface is a recreation of Nothing X, Nothing's own phone app, written in JavaScript on top of BudsLink. I wanted my headphones to feel like they belong with my laptop, as if the two were parts of one ecosystem. This project has no connection to Nothing.
+
 <p align="center">
   <img src="screenshots/window-light.png" width="42%" alt="The skinned app in light mode, headphones not connected">
   &nbsp;
