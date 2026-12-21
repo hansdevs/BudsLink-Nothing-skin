@@ -1,0 +1,67 @@
+:root {
+    --nx-bg: #f1f1f1;
+    --nx-card: #ffffff;
+    --nx-raise: #e7e7e7;
+    --nx-raise-hover: #dcdcdc;
+    --nx-track: #cfcfcf;
+    --nx-knob: #ffffff;
+    --nx-fg: #000000;
+    --nx-fg2: rgb(0 0 0 / 58%);
+    --nx-fg3: rgb(0 0 0 / 34%);
+    --nx-line: rgb(0 0 0 / 9%);
+    --nx-on: var(--nx-accent, #000000);
+    --nx-on-fg: #ffffff;
+    --nx-red: #d71921;
+    --nx-green: #17a24f;
+    --nx-art-dim: 0.4;
+
+    --window-bg-color: var(--nx-bg);
+    --window-fg-color: var(--nx-fg);
+    --view-bg-color: var(--nx-card);
+    --view-fg-color: var(--nx-fg);
+    --headerbar-bg-color: var(--nx-bg);
+    --headerbar-fg-color: var(--nx-fg);
+    --headerbar-backdrop-color: var(--nx-bg);
+    --headerbar-border-color: transparent;
+    --headerbar-shade-color: transparent;
+    --headerbar-darker-shade-color: transparent;
+    --sidebar-bg-color: var(--nx-bg);
+    --sidebar-backdrop-color: var(--nx-bg);
+    --card-bg-color: var(--nx-card);
+    --card-fg-color: var(--nx-fg);
+    --card-shade-color: var(--nx-line);
+    --dialog-bg-color: var(--nx-bg);
+    --dialog-fg-color: var(--nx-fg);
+    --popover-bg-color: var(--nx-card);
+    --popover-fg-color: var(--nx-fg);
+    --popover-shade-color: var(--nx-line);
+    --thumbnail-bg-color: var(--nx-card);
+    --accent-bg-color: var(--nx-on);
+    --accent-fg-color: var(--nx-on-fg);
+    --accent-color: var(--nx-on);
+    --destructive-bg-color: var(--nx-red);
+    --destructive-fg-color: #ffffff;
+    --destructive-color: var(--nx-red);
+    --error-color: var(--nx-red);
+    --success-color: var(--nx-green);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nx-bg: #000000;
+        --nx-card: #1b1b1d;
+        --nx-raise: #2d2d30;
+        --nx-raise-hover: #3a3a3d;
+        --nx-track: #3a3a3d;
+        --nx-knob: #000000;
+        --nx-fg: #ffffff;
+        --nx-fg2: rgb(255 255 255 / 60%);
+        --nx-fg3: rgb(255 255 255 / 34%);
+        --nx-line: rgb(255 255 255 / 9%);
+        --nx-on: var(--nx-accent, #ffffff);
+        --nx-on-fg: #000000;
+        --nx-red: #eb2f39;
+        --nx-green: #2fd16f;
+        --nx-art-dim: 0.32;
+    }
+}

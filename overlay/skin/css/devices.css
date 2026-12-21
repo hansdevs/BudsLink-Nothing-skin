@@ -1,0 +1,243 @@
+.nx-chips {
+    margin: 0 16px 2px 16px;
+}
+
+button.nx-chip {
+    min-width: 46px;
+    min-height: 46px;
+    padding: 0;
+    border-radius: 999px;
+    background-color: var(--nx-card);
+    color: var(--nx-fg);
+    box-shadow: none;
+    outline-offset: 2px;
+}
+
+button.nx-chip:hover {
+    background-color: var(--nx-raise);
+}
+
+button.nx-chip:checked {
+    box-shadow: inset 0 0 0 1.5px var(--nx-fg);
+}
+
+button.nx-chip.nx-off image,
+button.nx-chip.nx-off picture {
+    opacity: 0.45;
+}
+
+.nx-live-dot {
+    min-width: 9px;
+    min-height: 9px;
+    border-radius: 999px;
+    background-color: var(--nx-green);
+    box-shadow: 0 0 0 2px var(--nx-bg);
+}
+
+.nx-page {
+    margin: 0 14px 18px 14px;
+}
+
+.nx-art-plate {
+    min-width: 148px;
+    min-height: 148px;
+    border-radius: 999px;
+    background-color: var(--nx-card);
+    color: var(--nx-fg);
+}
+
+.nx-art-off {
+    opacity: var(--nx-art-dim);
+}
+
+.nx-pct {
+    font-size: 13px;
+    font-weight: 500;
+    font-feature-settings: "tnum";
+}
+
+progressbar.nx-batt {
+    min-width: 54px;
+}
+
+progressbar.nx-batt > trough {
+    min-height: 3px;
+    min-width: 54px;
+    border-radius: 2px;
+    background-color: var(--nx-track);
+    border: none;
+}
+
+progressbar.nx-batt > trough > progress {
+    min-height: 3px;
+    min-width: 0;
+    border-radius: 2px;
+    background-color: var(--nx-fg);
+    border: none;
+}
+
+progressbar.nx-batt.nx-low > trough > progress {
+    background-color: var(--nx-red);
+}
+
+progressbar.nx-batt.nx-absent > trough {
+    background-color: var(--nx-line);
+}
+
+.nx-card {
+    background-color: var(--nx-card);
+    border-radius: 22px;
+    padding: 16px 16px 18px 16px;
+}
+
+.nx-card-title {
+    font-size: 15.5px;
+    font-weight: 500;
+}
+
+.nx-card-sub {
+    font-size: 12.5px;
+    color: var(--nx-fg2);
+}
+
+button.nx-mode {
+    min-width: 58px;
+    min-height: 58px;
+    padding: 0;
+    border-radius: 999px;
+    background-color: var(--nx-raise);
+    color: var(--nx-fg2);
+    box-shadow: none;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+button.nx-mode:hover {
+    background-color: var(--nx-raise-hover);
+    color: var(--nx-fg);
+}
+
+button.nx-mode:checked {
+    background-color: var(--nx-on);
+    color: var(--nx-on-fg);
+}
+
+.nx-mode-label {
+    font-size: 12px;
+    color: var(--nx-fg2);
+}
+
+.nx-mode-label.nx-current {
+    color: var(--nx-fg);
+}
+
+button.nx-seg {
+    padding: 8px 0 2px 0;
+    min-height: 0;
+    border-radius: 8px;
+    background: none;
+    box-shadow: none;
+    color: var(--nx-fg2);
+    font-size: 12px;
+    font-weight: 400;
+}
+
+button.nx-seg .nx-seg-bar {
+    min-height: 5px;
+    border-radius: 3px;
+    background-color: var(--nx-raise);
+    transition: background-color 160ms ease;
+}
+
+button.nx-seg:hover .nx-seg-bar {
+    background-color: var(--nx-raise-hover);
+}
+
+button.nx-seg:checked {
+    color: var(--nx-fg);
+}
+
+button.nx-seg:checked .nx-seg-bar {
+    background-color: var(--nx-on);
+}
+
+.nx-option-title {
+    font-size: 12.5px;
+    color: var(--nx-fg2);
+}
+
+.nx-option-row {
+    min-height: 34px;
+}
+
+.nx-tile {
+    background-color: var(--nx-card);
+    border-radius: 22px;
+    padding: 15px 16px 14px 16px;
+    min-height: 92px;
+    color: var(--nx-fg);
+    box-shadow: none;
+    font-weight: 400;
+}
+
+button.nx-tile:hover {
+    background-color: var(--nx-raise);
+}
+
+button.nx-tile:active {
+    background-color: var(--nx-raise-hover);
+}
+
+.nx-tile.nx-tile-row {
+    min-height: 0;
+    padding: 14px 16px;
+}
+
+.nx-level-ticks button {
+    min-width: 5px;
+    min-height: 20px;
+    padding: 0 3px;
+    border-radius: 3px;
+    background: none;
+    box-shadow: none;
+}
+
+.nx-level-ticks button > box {
+    min-width: 3px;
+    min-height: 14px;
+    border-radius: 2px;
+    background-color: var(--nx-track);
+}
+
+.nx-level-ticks button.nx-lit > box {
+    background-color: var(--nx-fg);
+}
+
+.nx-level-ticks button:hover > box {
+    background-color: var(--nx-fg2);
+}
+
+.nx-level-ticks:disabled button > box {
+    background-color: var(--nx-line);
+}
+
+button.nx-action {
+    min-height: 48px;
+    padding: 0 28px;
+    border-radius: 16px;
+    background-color: var(--nx-on);
+    color: var(--nx-on-fg);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    box-shadow: none;
+}
+
+button.nx-action:hover {
+    opacity: 0.88;
+}
+
+button.nx-action:disabled {
+    background-color: var(--nx-raise);
+    color: var(--nx-fg2);
+    opacity: 1;
+}

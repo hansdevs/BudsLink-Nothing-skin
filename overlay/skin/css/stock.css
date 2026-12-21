@@ -1,0 +1,202 @@
+.card,
+list.boxed-list,
+list.boxed-list-separate > row {
+    border-radius: 20px;
+    box-shadow: none;
+    background-color: var(--nx-card);
+}
+
+list.boxed-list > row:first-child,
+list.boxed-list > row:first-child > box.header {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+list.boxed-list > row:last-child,
+list.boxed-list > row:last-child > box.header {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+list.boxed-list > row {
+    min-height: 58px;
+}
+
+preferencesgroup .heading {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--nx-fg2);
+}
+
+row .title {
+    font-size: 15px;
+}
+
+row .subtitle {
+    font-size: 12.5px;
+    color: var(--nx-fg2);
+    opacity: 1;
+}
+
+button {
+    border-radius: 14px;
+    font-weight: 500;
+}
+
+button.circular,
+menubutton.circular > button {
+    border-radius: 999px;
+}
+
+menubutton.circular > button,
+button.circular:not(.flat):not(.nx-mode):not(.nx-chip) {
+    background-color: var(--nx-raise);
+    color: var(--nx-fg);
+    box-shadow: none;
+}
+
+menubutton.circular > button:hover,
+button.circular:not(.flat):not(.nx-mode):not(.nx-chip):hover {
+    background-color: var(--nx-raise-hover);
+}
+
+button.suggested-action,
+button.destructive-action {
+    border-radius: 14px;
+    letter-spacing: 0.2px;
+}
+
+switch {
+    min-width: 0;
+    min-height: 0;
+    padding: 3px;
+    border-radius: 999px;
+    background-color: var(--nx-track);
+    box-shadow: none;
+}
+
+switch > slider {
+    min-width: 20px;
+    min-height: 20px;
+    border-radius: 999px;
+    background-color: var(--nx-knob);
+    box-shadow: none;
+}
+
+switch:checked {
+    background-color: var(--nx-on);
+}
+
+switch:checked > slider {
+    background-color: var(--nx-on-fg);
+}
+
+switch:disabled {
+    opacity: 0.45;
+}
+
+scale > trough {
+    min-height: 4px;
+    border-radius: 2px;
+    background-color: var(--nx-track);
+}
+
+scale.vertical > trough {
+    min-width: 4px;
+}
+
+scale > trough > highlight {
+    border-radius: 2px;
+    background-color: var(--nx-fg);
+}
+
+scale > trough > slider {
+    min-width: 18px;
+    min-height: 18px;
+    margin: -8px;
+    border-radius: 999px;
+    background-color: var(--nx-fg);
+    box-shadow: 0 0 0 3px var(--nx-card);
+}
+
+checkbutton > check,
+checkbutton > radio {
+    min-width: 18px;
+    min-height: 18px;
+    box-shadow: inset 0 0 0 1.5px var(--nx-fg3);
+    background-color: transparent;
+}
+
+checkbutton > check {
+    border-radius: 6px;
+}
+
+checkbutton > check:checked,
+checkbutton > radio:checked {
+    background-color: var(--nx-on);
+    color: var(--nx-on-fg);
+    box-shadow: none;
+}
+
+dropdown > button,
+combobox > button,
+spinbutton,
+entry {
+    border-radius: 12px;
+    background-color: var(--nx-raise);
+    box-shadow: none;
+}
+
+dropdown > button:hover {
+    background-color: var(--nx-raise-hover);
+}
+
+popover > contents {
+    border-radius: 20px;
+    padding: 6px;
+    background-color: var(--nx-card);
+    box-shadow: 0 0 0 1px var(--nx-line), 0 10px 30px rgb(0 0 0 / 28%);
+}
+
+popover > arrow {
+    background-color: var(--nx-card);
+}
+
+popover listview > row,
+popover button.flat {
+    border-radius: 14px;
+    min-height: 30px;
+}
+
+popover listview > row:selected {
+    background-color: var(--nx-raise);
+}
+
+toggle-group {
+    border-radius: 14px;
+    background-color: var(--nx-raise);
+}
+
+toggle-group > toggle {
+    border-radius: 11px;
+}
+
+toggle-group > toggle:checked {
+    background-color: var(--nx-on);
+    color: var(--nx-on-fg);
+}
+
+toast {
+    border-radius: 16px;
+}
+
+.flat-button {
+    padding: 2px 10px;
+    min-height: 0;
+    border-radius: 6px;
+}
+
+.budslink-toggle-group toggle {
+    min-width: 64px;
+    min-height: 32px;
+}

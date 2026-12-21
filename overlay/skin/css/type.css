@@ -1,0 +1,35 @@
+.nx-title {
+    font-family: "Roboto Serif", serif;
+    font-variation-settings: "wdth" 76;
+    font-weight: 300;
+    font-size: 25px;
+    letter-spacing: -0.2px;
+}
+
+.nx-device-name {
+    font-family: "Roboto Serif", serif;
+    font-variation-settings: "wdth" 76;
+    font-weight: 300;
+    font-size: 23px;
+    letter-spacing: -0.2px;
+}
+
+.nx-caps {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+    color: var(--nx-fg2);
+}
+
+.nx-dim {
+    color: var(--nx-fg2);
+}
+
+.nx-faint {
+    color: var(--nx-fg3);
+}
+
+.nx-note {
+    font-size: 12.5px;
+    color: var(--nx-fg2);
+}

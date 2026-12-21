@@ -1,0 +1,24 @@
+headerbar {
+    min-height: 54px;
+    box-shadow: none;
+    border: none;
+}
+
+headerbar .nx-title {
+    margin-left: 10px;
+}
+
+.nx-header-button > button {
+    min-width: 30px;
+    min-height: 30px;
+    padding: 0;
+}
+
+windowcontrols > button > image {
+    background-color: var(--nx-raise);
+    color: var(--nx-fg);
+}
+
+windowcontrols > button:hover > image {
+    background-color: var(--nx-raise-hover);
+}

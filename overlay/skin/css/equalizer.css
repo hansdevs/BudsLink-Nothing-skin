@@ -1,0 +1,26 @@
+button.nx-preset {
+    min-height: 54px;
+    padding: 0 16px;
+    border-radius: 18px;
+    background-color: var(--nx-card);
+    color: var(--nx-fg);
+    box-shadow: none;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+button.nx-preset:hover {
+    background-color: var(--nx-raise);
+}
+
+button.nx-preset:checked {
+    background-color: var(--nx-on);
+    color: var(--nx-on-fg);
+    font-weight: 500;
+}
+
+.nx-band-value {
+    font-size: 12px;
+    font-feature-settings: "tnum";
+    color: var(--nx-fg2);
+}
